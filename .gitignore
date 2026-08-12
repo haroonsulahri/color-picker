@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/
+
+dist/
+*.zip
+*.crx
+*.pem
+
+.env
+.env.*

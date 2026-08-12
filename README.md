@@ -2,6 +2,9 @@
 
 ![Haroone Color Picker Banner](assets/img/color-picker.png)
 
+[![Extension quality](https://github.com/haroonsulahri/color-picker/actions/workflows/quality.yml/badge.svg)](https://github.com/haroonsulahri/color-picker/actions/workflows/quality.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2563eb.svg)](LICENSE)
+
 Haroone Color Picker is a Chrome Manifest V3 extension for picking colors directly from the visible page, including images, banners, gradients, and small UI details. It opens a live in-page picker, shows a zoomed pixel preview, lets you copy `HEX`, `RGB(A)`, or `HSL(A)`, and stores your preferences, recents, and favorites locally.
 
 ## Highlights
@@ -52,7 +55,7 @@ Saved with `chrome.storage.local`:
 1. Open `chrome://extensions`.
 2. Enable `Developer mode`.
 3. Click `Load unpacked`.
-4. Select the `color picker` folder.
+4. Select the cloned `color-picker` folder.
 
 ## How To Use
 
@@ -80,12 +83,15 @@ Keyboard shortcut:
 ## Project Structure
 
 ```text
-color picker/
+color-picker/
 ├─ assets/img/color-picker.png
 ├─ background.js
+├─ CHANGELOG.md
 ├─ content.js
 ├─ icons/
+├─ LICENSE
 ├─ manifest.json
+├─ PRIVACY.md
 ├─ popup.css
 ├─ popup.html
 ├─ popup.js
@@ -113,4 +119,8 @@ color picker/
 
 ## License
 
-This repository does not currently include a license file.
+Released under the [MIT License](LICENSE).
+
+## Privacy
+
+The extension does not collect or transmit personal data. Preferences, recent colors, and favorites stay in Chrome extension storage. See [PRIVACY.md](PRIVACY.md).
